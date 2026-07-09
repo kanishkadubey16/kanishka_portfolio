@@ -7,9 +7,8 @@ import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/Button';
 
 const navLinks = [
-  { name: 'Expertise', href: '#expertise' },
+  { name: 'Skills', href: '#skills' },
   { name: 'Work', href: '#work' },
-  { name: 'Experience', href: '#experience' },
 ];
 
 export default function Navigation() {

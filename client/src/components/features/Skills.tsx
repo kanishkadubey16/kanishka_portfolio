@@ -15,53 +15,59 @@ const skillCategories = [
   {
     id: "ai-ml",
     name: "AI & Machine Learning",
-    description: "Architecting intelligent systems and predictive models.",
+    description: "Architecting intelligent systems and natural language processing pipelines.",
     skills: [
-      { name: "TensorFlow", icon: "tensorflow", desc: "Building and training deep neural networks.", useCase: "Computer Vision, NLP" },
-      { name: "PyTorch", icon: "pytorch", desc: "Dynamic computational graphs for research.", useCase: "Generative AI, Model Training" },
-      { name: "Scikit-Learn", icon: "scikitlearn", desc: "Classical machine learning algorithms.", useCase: "Classification, Regression" },
+      { name: "Generative AI", icon: "pytorch", desc: "Building GenAI applications", useCase: "RAG, Code Generation" },
+      { name: "Machine Learning", icon: "scikitlearn", desc: "Classical ML and model training", useCase: "Predictive Analytics" },
+      { name: "NLP", icon: "python", desc: "Natural Language Processing", useCase: "Text Classification, Search" },
+      { name: "LangChain", icon: "bash", desc: "LLM Orchestration framework", useCase: "Agents, Chains" },
+      { name: "OpenAI API", icon: "nextjs", desc: "Integration with LLM APIs", useCase: "Prompt Engineering" },
     ]
   },
   {
-    id: "backend",
-    name: "Backend Development",
-    description: "Building resilient, scalable server-side architectures.",
+    id: "languages",
+    name: "Programming Languages",
+    description: "Core languages for backend, frontend, and data processing.",
     skills: [
-      { name: "Node.js", icon: "nodejs", desc: "Event-driven, non-blocking I/O for scalable APIs.", useCase: "Microservices, Real-time Apps" },
-      { name: "Python", icon: "python", desc: "Versatile language for backend and data processing.", useCase: "Data Pipelines, AI APIs" },
-      { name: "Express", icon: "express", desc: "Fast, unopinionated web framework for Node.", useCase: "REST APIs, Middleware" },
-      { name: "Go", icon: "go", desc: "Highly concurrent, compiled language.", useCase: "High-performance services" },
+      { name: "Python", icon: "python", desc: "Data processing & AI", useCase: "ML, Backend APIs" },
+      { name: "TypeScript", icon: "typescript", desc: "Strongly typed JavaScript", useCase: "Full Stack Apps" },
+      { name: "JavaScript", icon: "javascript", desc: "Web interactions", useCase: "Frontend, DOM" },
+      { name: "SQL", icon: "mysql", desc: "Relational querying", useCase: "Data Analytics, DB Management" },
+      { name: "HTML & CSS", icon: "html5", desc: "Web foundation", useCase: "UI Layouts" },
     ]
   },
   {
-    id: "frontend",
-    name: "Frontend Development",
-    description: "Crafting pixel-perfect, highly interactive user interfaces.",
+    id: "frameworks",
+    name: "Frameworks & Libraries",
+    description: "Tools for building scalable applications and processing data.",
     skills: [
-      { name: "React", icon: "react", desc: "Component-based UI library.", useCase: "SPA, Complex Dashboards" },
-      { name: "Next.js", icon: "nextjs", desc: "React framework for production.", useCase: "SSR, SSG, SEO-optimized sites" },
-      { name: "TypeScript", icon: "typescript", desc: "Strongly typed JavaScript.", useCase: "Large-scale application safety" },
-      { name: "Tailwind CSS", icon: "tailwindcss", desc: "Utility-first CSS framework.", useCase: "Rapid, consistent styling" },
+      { name: "React", icon: "react", desc: "Component-based UI library.", useCase: "SPA, Dashboards" },
+      { name: "Next.js", icon: "nextjs", desc: "React framework for production.", useCase: "SSR, SSG, SEO" },
+      { name: "Node.js", icon: "nodejs", desc: "Event-driven backend.", useCase: "Microservices" },
+      { name: "Express JS", icon: "express", desc: "Fast web framework for Node.", useCase: "REST APIs" },
+      { name: "Tailwind CSS", icon: "tailwindcss", desc: "Utility-first CSS framework.", useCase: "Rapid styling" },
+      { name: "Pandas & NumPy", icon: "pandas", desc: "Data manipulation", useCase: "Data Analytics" },
     ]
   },
   {
     id: "databases",
-    name: "Databases & Storage",
-    description: "Designing efficient schemas and managing data scale.",
+    name: "Databases & Tools",
+    description: "Designing efficient schemas and data pipelines.",
     skills: [
-      { name: "MongoDB", icon: "mongodb", desc: "NoSQL document database.", useCase: "Flexible schema, high volume data" },
-      { name: "PostgreSQL", icon: "postgresql", desc: "Advanced open-source relational DB.", useCase: "Complex queries, ACID transactions" },
-      { name: "Redis", icon: "redis", desc: "In-memory data structure store.", useCase: "Caching, Message Queues" },
+      { name: "MongoDB", icon: "mongodb", desc: "NoSQL document database.", useCase: "Flexible schema" },
+      { name: "MySQL", icon: "mysql", desc: "Relational DB.", useCase: "Complex queries" },
+      { name: "Firebase", icon: "firebase", desc: "BaaS Platform", useCase: "Realtime DB, Auth" },
+      { name: "Tableau", icon: "bash", desc: "Data Visualization", useCase: "Dashboards, Analytics" },
     ]
   },
   {
     id: "cloud-devops",
-    name: "Cloud & Deployment",
-    description: "Deploying and maintaining cloud infrastructure.",
+    name: "DevOps & Domain Skills",
+    description: "Source control, design, and API testing.",
     skills: [
-      { name: "Docker", icon: "docker", desc: "Containerization platform.", useCase: "Environment consistency" },
-      { name: "AWS", icon: "amazonwebservices", desc: "Comprehensive cloud platform.", useCase: "EC2, S3, Lambda, Serverless" },
-      { name: "Linux", icon: "linux", desc: "Open-source OS.", useCase: "Server administration, scripting" },
+      { name: "Git & Github", icon: "git", desc: "Version control.", useCase: "Collaboration, CI/CD" },
+      { name: "Figma", icon: "figma", desc: "UI/UX Design", useCase: "Wireframing, Prototyping" },
+      { name: "Postman", icon: "bash", desc: "API Testing", useCase: "Endpoint validation" },
     ]
   }
 ];

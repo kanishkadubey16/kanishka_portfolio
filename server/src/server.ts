@@ -22,7 +22,8 @@ app.get('/', (req, res) => {
 });
 
 // Routes will be mounted here
-// app.use('/api/projects', projectRoutes);
+import projectRoutes from './routes/projectRoutes';
+app.use('/api/projects', projectRoutes);
 // app.use('/api/auth', authRoutes);
 
 app.listen(PORT, () => {

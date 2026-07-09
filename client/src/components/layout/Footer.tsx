@@ -1,7 +1,8 @@
 "use client";
 
 import React from 'react';
-import { ArrowUp, Github, Linkedin, Twitter, Mail } from 'lucide-react';
+import { ArrowUp, Mail } from 'lucide-react';
+import { GithubIcon, LinkedinIcon, TwitterIcon } from '@/components/ui/Icons';
 import { Button } from '@/components/ui/Button';
 
 export default function Footer() {
@@ -24,10 +25,10 @@ export default function Footer() {
 
           <div className="flex space-x-4">
             <a href="https://github.com/kanishkadubey16" target="_blank" rel="noreferrer" className="text-slate hover:text-copper transition-colors p-2 bg-charcoal-elevated rounded-full">
-              <Github size={20} />
+              <GithubIcon size={20} />
             </a>
             <a href="https://linkedin.com/in/kanishkadubey" target="_blank" rel="noreferrer" className="text-slate hover:text-copper transition-colors p-2 bg-charcoal-elevated rounded-full">
-              <Linkedin size={20} />
+              <LinkedinIcon size={20} />
             </a>
             <a href="mailto:hello@kanishkadubey.com" className="text-slate hover:text-copper transition-colors p-2 bg-charcoal-elevated rounded-full">
               <Mail size={20} />
